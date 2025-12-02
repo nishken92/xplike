@@ -28,6 +28,170 @@
   color: #61dafb;
 }
 
+.title {
+  text-align: center;
+}
+
+.nav-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #3c31d8;
+  padding: 0px 0px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  height: 50px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: left;
+  margin: 10;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+  margin: 0 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor:pointer;
+}
+
+.nav-item:hover {
+  background-color: #1e6f06;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  bottom: 100%; /* <-- This makes it appear above the parent */
+  left: 0;
+  background-color: #C0C0C0;
+  min-width: 350px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  /*z-index: 1;*/
+  border-radius: 4px;
+  margin-bottom: 0px; /* Optional spacing between dropdown and parent */
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.dropdown-content li a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: black;
+}
+
+/* Hover effect for dropdown links */
+.dropdown-content li a:hover {
+  background-color: #3c31d8;
+  color: white;
+  visibility: visible;
+  border-style: dashed;
+  border-color: black;
+}
+
+/* Show dropdown on hover */
+.nav-item.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.bloglist {
+  position: fixed;
+  right: 8px;
+  bottom: 350px;
+  width: 300px;
+  height: 380px;       /* controls the scrollable area */
+  overflow-y: auto;     /* scroll bar appears when needed */
+  background: #C0C0C0;
+  border-radius: 8px;
+  padding: 10px 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  margin-top: -57px;
+}
+
+.blog-title {
+  list-style: none;
+  justify-content: left;
+  margin: 10;
+  padding: 0;
+  line-height: 30px;
+}
+
+.blog-item {
+  margin: 0 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+body {
+  background-color: #C0C0C0;
+  background-image: url("images/ken2.jpeg");
+  background-size: cover;
+}
+
+.nav-item-button:hover {
+  color: #61dafb;
+}
+
+.nav-item {
+  background-color: #2cac05;
+  color: white;
+  font-weight: bold;
+  font-size: larger;
+  padding: 12px 18px;
+  margin-top: -15px;
+}
+
+.dowpdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; /* Position below the navbar item */
+  left: 0;
+  background-color: #f9f9f9;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-radius: 4px;
+}
+
+.dowpdown-content li a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: black;
+}
+
+.dowpdown-content li a:hover {
+  background-color: #f1f1f1;
+}
+
+dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.passport-img {
+  top: 200px;
+  left: 200px;
+  bottom: 200px;
+}
+
+.move-image {
+  position: relative; /* allows offsetting */
+  top: 5px;          /* moves down */
+  left: 0px;        /* moves right */
+}
+
+.img-title {
+  margin-top: 8px;       /* space between image and title */
+  font-weight: bold;
+  color: #333;
+  top: 15px;          /* moves down */
+  left: 10px;
+}
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
